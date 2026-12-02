@@ -1,0 +1,98 @@
+[
+  {
+    "name": "orquestar",
+    "title_es": "Orquestar",
+    "title_en": "Orchestrate",
+    "desc_es": "El agente principal planifica y coordina; los subagentes ejecutan unidades independientes en paralelo.",
+    "desc_en": "The main agent plans and coordinates while subagents execute independent units in parallel.",
+    "category": "Orquestación"
+  },
+  {
+    "name": "paralelizar",
+    "title_es": "Paralelizar",
+    "title_en": "Parallelize",
+    "desc_es": "Descompone una tarea y lanza el máximo de subagentes a la vez, priorizando velocidad sobre tokens.",
+    "desc_en": "Splits a task and launches as many subagents at once as possible, prioritizing speed over tokens.",
+    "category": "Orquestación"
+  },
+  {
+    "name": "en-paralelo",
+    "title_es": "En paralelo",
+    "title_en": "In parallel",
+    "desc_es": "Descubre tareas pendientes que se pueden hacer en paralelo y las ejecuta concurrentemente.",
+    "desc_en": "Finds pending tasks that can run in parallel and executes them concurrently.",
+    "category": "Orquestación"
+  },
+  {
+    "name": "criticar",
+    "title_es": "Criticar",
+    "title_en": "Critique",
+    "desc_es": "Crítico read-only que reporta agujeros de seguridad, bugs probables y UI fea sin tocar código.",
+    "desc_en": "Read-only critic that reports security holes, likely bugs and ugly UI without touching code.",
+    "category": "Calidad y seguridad"
+  },
+  {
+    "name": "auditar-codigo",
+    "title_es": "Auditar código",
+    "title_en": "Code audit",
+    "desc_es": "Auditoría autónoma con 6 agentes read-only en paralelo y un reporte de mejoras priorizado.",
+    "desc_en": "Autonomous audit with 6 parallel read-only agents and a prioritized improvement report.",
+    "category": "Calidad y seguridad"
+  },
+  {
+    "name": "auditar-supabase",
+    "title_es": "Auditar Supabase",
+    "title_en": "Supabase audit",
+    "desc_es": "Auditoría de seguridad de Supabase: RLS, grants reales, PoC read-only y migración de remediación.",
+    "desc_en": "Supabase security audit: RLS, real grants, read-only PoC and a remediation migration.",
+    "category": "Calidad y seguridad"
+  },
+  {
+    "name": "generador-de-objetivo-de-un-proyecto",
+    "title_es": "Generador de objetivo de un proyecto",
+    "title_en": "Project goal generator",
+    "desc_es": "Define, aclara y valida el objetivo de alto nivel de un proyecto con una entrevista que aporta valor.",
+    "desc_en": "Defines, clarifies and validates a project's high-level goal through a value-adding interview.",
+    "category": "Producto"
+  },
+  {
+    "name": "estudio-de-mercado",
+    "title_es": "Estudio de mercado",
+    "title_en": "Market study",
+    "desc_es": "Estudio de mercado citado con investigación web en paralelo por frentes y veredicto accionable.",
+    "desc_en": "Cited market study with parallel web research by fronts and an actionable verdict.",
+    "category": "Producto"
+  },
+  {
+    "name": "meta-campana",
+    "title_es": "Campaña de Meta Ads",
+    "title_en": "Meta Ads campaign",
+    "desc_es": "Planifica una campaña de Meta Ads (objetivo, estructura, targeting, presupuesto, tracking) y deja un spec YAML.",
+    "desc_en": "Plans a Meta Ads campaign (objective, structure, targeting, budget, tracking) and outputs a YAML spec.",
+    "category": "Marketing"
+  },
+  {
+    "name": "meta-creativos",
+    "title_es": "Creativos de Meta Ads",
+    "title_en": "Meta Ads creatives",
+    "desc_es": "Genera ángulos, hooks, guiones de Reels y copy para anuncios de Meta.",
+    "desc_en": "Generates angles, hooks, Reel scripts and copy for Meta ads.",
+    "category": "Marketing"
+  },
+  {
+    "name": "meta-audit",
+    "title_es": "Auditoría de Meta Ads",
+    "title_en": "Meta Ads audit",
+    "desc_es": "Diagnostica una campaña de Meta Ads en marcha y devuelve un plan de fixes priorizado, sin tocar la cuenta.",
+    "desc_en": "Diagnoses a running Meta Ads campaign and returns a prioritized fix plan without touching the account.",
+    "category": "Marketing"
+  },
+  {
+    "name": "meta-compara",
+    "title_es": "Comparar iteraciones de Meta Ads",
+    "title_en": "Meta Ads iteration compare",
+    "desc_es": "Compara iteraciones de pauta head-to-head con disciplina estadística y recomienda una única próxima palanca.",
+    "desc_en": "Compares ad iterations head-to-head with statistical discipline and recommends one next lever.",
+    "category": "Marketing"
+  }
+]
